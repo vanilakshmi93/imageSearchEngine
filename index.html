@@ -1,0 +1,50 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Image Search Engine</title>
+    <link rel="stylesheet" href="imgs.css">
+ </head>
+<body>
+    <h1>Image Search Engine</h1>
+    <form id="search-form">
+        <input type="text" id="search-box" placeholder="search anything here...">
+        <button>search</button>
+    </form>
+    <div id="search-result"></div>
+    <button id="show-more-btn">show more</button>
+    <script src="script.js"></script>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Search Engine</title>
+  <link rel="stylesheet" href="imgs.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Image Search Engine</h1>
+
+    <!-- Text search -->
+    <form id="search-form" class="search-box">
+      <input type="text" id="search-box" placeholder="search anything here...">
+      <button type="submit" class="search-btn">search</button>
+    </form>
+
+    <!-- Image upload -->
+    <div class="image-search">
+      <input type="file" id="image-upload" accept="image/*">
+      <button type="button" class="search-image-btn">Search by Image</button>
+    </div>
+
+    <div id="search-result"></div>
+    <button id="show-more-btn">Show More</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
